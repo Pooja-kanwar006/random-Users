@@ -13,8 +13,9 @@ async function getUser() {
 }
 getUser();
 document.querySelector(".refresh").addEventListener("click", () => {
-
-document.querySelectorAll(".user").forEach((ele)=>{ele.remove()})
+  document.querySelectorAll(".user").forEach((ele) => {
+    ele.remove();
+  });
   getUser();
 });
 function newUser(userData, userNumber) {
