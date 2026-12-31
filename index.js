@@ -1,3 +1,6 @@
+// update discriptio of user "random users js await async concept"
+
+
 async function getUser() {
   let response = await fetch("https://randomuser.me/api/?results=3");
   let data = await response.json();
