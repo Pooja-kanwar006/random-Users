@@ -1,4 +1,4 @@
-// update discriptio of user "random users js await async concept"
+ 
 
 
 async function getUser() {
